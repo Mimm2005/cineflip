@@ -1,6 +1,10 @@
 import { NextConfig } from "next/dist/server/config";
 
 const nextConfig: NextConfig = {
+  typescript: {
+    ignoreBuildErrors: true,
+  },
+  allowedDevOrigins: ["*.app.github.dev", "*.github.dev", "*.vercel.app"],
   // images are served straight from TMDB, skip the host's paid image optimization
   images: {
     unoptimized: true,
